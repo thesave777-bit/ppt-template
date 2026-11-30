@@ -1,0 +1,4 @@
+interface:
+  display_name: "다브인터네셔널 탬플릿"
+  short_description: "다브 로고와 기존 디자인을 유지하는 발표용 PPT 제작 및 문구 편집"
+  default_prompt: "$dav-international-template 스킬로 첨부 내용을 다브인터네셔널 템플릿에 맞춰 발표용 PPT로 만들어줘."

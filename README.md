@@ -8,6 +8,7 @@
 |---|---|
 | `skills/dav-international-template/SKILL.md` | AI가 읽는 스킬 지침 |
 | `skills/dav-international-template/assets/DAV_International_Template.pptx` | 16:9 비율, 5장 원본 템플릿 |
+| `skills/dav-international-template/assets/DAV_Logo.png` | 템플릿에 적용된 다브인터네셔널 가로형 로고 원본 |
 | `skills/dav-international-template/scripts/template_text.py` | 도형·표 텍스트 조회 및 문구 교체 |
 | `requirements.txt` | Python 의존성 |
 
